@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "study_sha256": "569cd49ce9bc26964f7b39556572000aa938c5e91b0d4079063513c21bc4511a",
+  "counts": {
+    "families": 108,
+    "contexts": 432,
+    "subsets": 27648,
+    "individual_suboptimal": 55,
+    "ratio_suboptimal": 51,
+    "marginal_suboptimal": 9,
+    "marginal_better_than_individual": 51,
+    "marginal_worse_than_individual": 0,
+    "marginal_ties_individual": 381,
+    "valid_trace_transitions": 6048,
+    "reachability_steps": 536,
+    "greedy_candidate_scores": 7991,
+    "dp_masks": 3418,
+    "invariance_controls": 216
+  },
+  "known_answer_controls": 5,
+  "rejected_mutants": [
+    "closure",
+    "covered_nodes",
+    "cost",
+    "greedy_choice",
+    "oracle_optimum"
+  ],
+  "elapsed_seconds": 1.3947360840029432
+}

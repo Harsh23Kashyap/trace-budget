@@ -1,0 +1,17 @@
+[
+  {
+    "file": "trace-budget-case-219.json",
+    "case": 219,
+    "complete_family_and_selection_exact": true
+  },
+  {
+    "file": "trace-budget-case-432.json",
+    "case": 432,
+    "complete_family_and_selection_exact": true
+  },
+  {
+    "file": "trace-budget-filtered-census.csv",
+    "rows": 9,
+    "all_fields_and_order_exact": true
+  }
+]

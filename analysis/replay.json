@@ -1,0 +1,35 @@
+{
+  "status": "byte_identical",
+  "bytes": 5965287,
+  "sha256": "569cd49ce9bc26964f7b39556572000aa938c5e91b0d4079063513c21bc4511a",
+  "first_run": {
+    "families": 108,
+    "contexts": 432,
+    "subsets": 27648,
+    "individual_suboptimal": 55,
+    "ratio_suboptimal": 51,
+    "marginal_suboptimal": 9,
+    "marginal_better_than_individual": 51,
+    "marginal_worse_than_individual": 0,
+    "marginal_ties_individual": 381,
+    "bytes": 5965287,
+    "sha256": "569cd49ce9bc26964f7b39556572000aa938c5e91b0d4079063513c21bc4511a",
+    "elapsed_seconds": 0.21063841599971056
+  },
+  "second_run": {
+    "families": 108,
+    "contexts": 432,
+    "subsets": 27648,
+    "individual_suboptimal": 55,
+    "ratio_suboptimal": 51,
+    "marginal_suboptimal": 9,
+    "marginal_better_than_individual": 51,
+    "marginal_worse_than_individual": 0,
+    "marginal_ties_individual": 381,
+    "bytes": 5965287,
+    "sha256": "569cd49ce9bc26964f7b39556572000aa938c5e91b0d4079063513c21bc4511a",
+    "elapsed_seconds": 0.22502995799732162
+  },
+  "failures": [],
+  "protocol_amendments": []
+}
