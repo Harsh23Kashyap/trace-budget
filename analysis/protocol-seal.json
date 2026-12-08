@@ -1,0 +1,6 @@
+{
+  "inputs_sha256": "65d392f95846e05ab7bd2489ad4ccd10daad8c1fbf2db858ece4e7e0e940c96e",
+  "protocol_sha256": "34f325812ae06516811f582849b0f6eae61ae02f310d4cc2d11e50e56cda5b8c",
+  "sealed_at_utc": "2026-12-08T00:10:33.046274+00:00",
+  "status": "sealed_before_scoring"
+}

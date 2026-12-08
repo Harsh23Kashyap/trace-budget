@@ -1,0 +1,34 @@
+{
+  "baseline": "Compute positive-length reachability using the literal slide26 wavefront algorithm. For each trace count distinct visited nodes intersecting that closure, matching slide30. Authored budget wrapper sorts descending count, then ascending cost, then input ID; scan once, append every fitting trace, including zero-gain ones. Neither wrapper nor tie rule is claimed as a source implementation.",
+  "budgets": "Four strictly increasing budgets per family: cumulative sum of the1/2/3/4cheapest trace costs. Unit-cost families thus use1/2/3/4. There are432 family/budget contexts.",
+  "cohort": "108 families: common path lengths4/6/8 x branch lengths2/4/6 x shared prefix0/2 x unit or trace-length costs x target scopes all/common-tail/branch-pair. Four common traces share all common nodes, differing by0/1/2/3 repetitions of the last-two-node cycle. Four branch traces share0or2 common nodes then visit disjoint branch chains. A disconnected1000->1001 component must remain unreachable. All supplied traces are valid graph walks from0.",
+  "controls": "Second static ranking uses individual target-node-count/cost, then greater node count, then lower cost and ID, with the same one-pass affordable scan. This distinguishes cost normalization from marginal coverage.",
+  "default": "Choose c6,d4,shared2,unit costs,all scope,budget of3 cheapest traces, before scoring. It deliberately illustrates overlap, not typical production performance.",
+  "edge_diagnostic": "Trace edge coverage uses consecutive directed pairs with both endpoints in target closure. Edge union is reported separately and is not optimized. It does not enumerate execution paths or prove testing completeness.",
+  "extension": "At each step choose an affordable unselected trace with largest new-target-node-count/cost, then greater new-node count, then lower cost and ID. Stop if none has positive new coverage. Record the full candidate score/fit/gain table at every step.",
+  "limitations": [
+    "Authored graph walks are not measured executions or production corpus",
+    "Trace-length costs are authored operation counts, not measured CPU or human time",
+    "Individual ranking source does not claim joint budget optimality; wrapper is explicitly authored",
+    "Marginal greedy has no claimed global optimality or cost-knapsack guarantee",
+    "Coverage does not establish bug yield, root cause, exploitability or full path exploration",
+    "Later Moflow0.8 repository is not assumed identical to2010Windowsprototype; no later code copied or executed"
+  ],
+  "oracle": "Enumerate all256 subsets of8 traces per family. Among cost<=budget choose maximum target-node union; ties choose lower total cost, then lexicographically smaller tuple of selected input IDs. This exact bounded oracle is a reference for this known cohort, not a scalable general solver.",
+  "outcomes": [
+    "Selected inputs, order, exact cost, target-node and induced-target-edge union for each policy",
+    "Independent coverage optimum and all tied optimum subsets at each budget",
+    "Baseline, cost-normalized and marginal regret vs node-union optimum",
+    "Full individual rank tables and selection-step candidate tables",
+    "All256 subset receipts per family, including infeasible subsets",
+    "Scope, budget and factor breakdowns without significance tests"
+  ],
+  "question": "Under an explicit input-selection budget, how does ranking each trace by its individual target-node coverage compare with accounting for overlap between selected traces?",
+  "reachability": "Initial frontier=roots and closure=empty. At each iteration collect outgoing successors of frontier, subtract closure, add to closure, repeat. This computes positive-length reachability; root inclusion requires a cycle. Store every frontier/closure step. Scope common-tail starts at common[c//2]; branch-pair starts at the first private nodes of branches0and1.",
+  "release": "Publish independent code, protocol, authored inputs, results and citations only; exclude acquired paper/slides/upstream source/private outreach.",
+  "replay": "Seal full inputs and protocol before any scoring. Run twice, require byte-identical canonical JSON. Preserve errors/amendments. No upstream code or binary executed.",
+  "schema": 1,
+  "source": "Richard Johnson and Lurene Grenier, Harder, Better, Faster, Stronger: Semi-Auto Vulnerability Research, Black Hat USA2010; paperSection3 and slides26/30/31",
+  "title": "Trace Budget",
+  "validation": "Independent checker uses Boolean transitive closure rather than wavefront, bitmask coverage rather than Python sets, and dynamic programming over budget/node masks rather than the runner subset oracle to verify maximum count and minimum cost. Also verify all256subset receipts and optimal ties, replay every rank/greedy decision, valid walks, scope exclusion, cost bounds. Relabel nodes and reverse graph edge order controls; zero/identical/disjoint coverage and cycle-root controls. Corrupt closure, covered-node set, cost, greedy choice and oracle optimum; all must reject."
+}
