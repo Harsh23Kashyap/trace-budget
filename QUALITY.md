@@ -1,0 +1,13 @@
+# Verification scope
+
+The exact authored study passed independent Boolean transitive closure, bit-mask coverage and budget dynamic-programming checks. These cover 108 families, 432 contexts, all 27,648 subsets, 6,048 valid trace transitions, 536 wavefront steps, 7,991 marginal candidate scores and 3,418 budget-DP masks. Five known-answer controls and 216 graph relabel/order invariance checks pass. Five intentionally altered outputs are rejected. A second full run is byte-identical. These checks establish consistency of the specified graph problem, not production fuzzing effectiveness.
+
+All 108 browser-family derivatives match complete raw inputs/results and their hashes. Actual Chrome downloads for cases 219 and 432 match the complete family, selected budget and provenance. The actual filtered CSV matches all nine greedy-failure rows, every exported field and saved order.
+
+All four views—Coverage, Decisions, Census and Methods—were inspected at desktop and 390 × 844 phone sizes. Whole-document width remained 390 pixels; the graph and wide tables use contained scroll regions. Browser interactions covered graph replay to zero/one/full selection, node inspection, keyboard activation of the disconnected control, all four policy roles, all three scopes, changed graph/cost factors, all four budget steps, decision progression/stop, greedy-failure navigation, invalid case 433 with stale content hidden and Enter recovery to 432, filtering/empty-clear/pagination and exports. A focused horizontal-scroll control responded to ArrowRight; a complete keyboard journey has not been performed.
+
+HTTP503 and checksum mismatch were injected separately for the index and a family file. All four errors were visible and recovered through Retry to default case 219. Validated family files are cached; stale async selections are guarded by a request counter. The latter is a code property, not a claim that every possible request race was browser-exercised.
+
+Eight completed, view-identified local axe-core scans in the header/main/footer scope reported zero violations. Coverage had 27 unresolved SVG contrast items on both desktop and phone; the other three views had no incomplete items. SVG incompletes are not passes and zero violations is not an accessibility certification. Extension/private harness content was outside the tested scope.
+
+Actual 200% browser zoom, OS reduced-motion activation, spoken screen-reader output, complete keyboard navigation and independent usability review remain unverified. No animation is used. Publication/hosted byte checks are separate release gates. This document alone does not establish them.
